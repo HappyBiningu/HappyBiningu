@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,45:0E7490,100:22D3EE&height=160&section=header&text=Tinotenda%20Biningu&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Senior%20Software%20Engineer%20%20%C2%B7%20%20Cloud%20%20%C2%B7%20%20Security%20%20%C2%B7%20%20Data%20Systems&descSize=16&descAlignY=72" width="100%" alt="Tinotenda Biningu" />
+<img src="./assets/hero-ops.svg" width="100%" alt="Animated operations banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=780&lines=Architecting+production+systems+end+to+end;Shipping+cloud+platforms+on+Azure+and+GitHub;Building+secure%2C+observable%2C+real-time+products;Turning+operational+data+into+decisions" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=4ADE80&center=true&vCenter=true&width=820&lines=booting+production+systems...;watching+packets+on+the+wire...;shipping+cloud+releases+on+azure...;hardening+the+path+from+edge+to+data..." alt="Typing intro" />
 
 <br/>
 
@@ -12,11 +12,17 @@
 <a href="https://github.com/HappyBiningu"><img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://komarev.com/ghpvc/?username=HappyBiningu&style=for-the-badge&color=0e7490" alt="Profile views" />
 
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
+
 </div>
 
----
+## Live ops terminal
 
-## `whoami`
+<div align="center">
+  <img src="./assets/ops-terminal.svg" width="100%" alt="Animated operations terminal" />
+</div>
+
+I design and ship production software across product engineering, cloud infrastructure, and data-heavy workflows. The work sits where architecture, CI/CD, and systems that have to stay up when the network, the vendor, or the payload misbehaves.
 
 ```bash
 tinotenda@prod:~$ cat ./profile.yml
@@ -24,17 +30,19 @@ name:        Tinotenda Biningu
 handle:      HappyBiningu
 role:        Senior Software Engineer
 base:        South Africa
-focus:       Full-stack systems, cloud operations, data platforms, security-minded delivery
 currently:   Synapse Analytics · Egsibit · Founder, Velodrop
 ships_with:  TypeScript, Python, React, Azure, GitHub Actions, PostgreSQL
-principle:   Design for failure, observe everything, keep the blast radius small
 ```
 
-I design and ship production software across product engineering, cloud infrastructure, and data-heavy workflows. The work sits at the intersection of application architecture, CI/CD, and systems that have to stay up when the network, the vendor, or the payload misbehaves.
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
----
+## Packets in motion
 
-## Operating model
+<div align="center">
+  <img src="./assets/packet-flow.svg" width="100%" alt="Animated production packet flow" />
+</div>
+
+The loop is deliberate: architecture first, then implementation, then the operational surface. Deploy, watch, harden, repeat.
 
 ```mermaid
 flowchart LR
@@ -46,17 +54,19 @@ flowchart LR
     F --> G[Observability]
     G --> H[Security review]
     H --> A
-
-    C -.-> I[Realtime tracking / OCR]
-    D -.-> J[PostgreSQL / analytics]
-    E -.-> K[Azure VMs / Nginx]
-    F -.-> L[GitHub Actions]
-    H -.-> M[AuthN, secrets, least privilege]
 ```
 
-The loop is deliberate: architecture first, then implementation, then the operational surface — deploy, watch, harden, repeat.
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
----
+## Security watch
+
+<div align="center">
+  <img src="./assets/ids-scan.svg" width="100%" alt="Animated defensive security scan" />
+</div>
+
+Security work is engineering-led: identity and access, secret handling, VPN and API integration checks, and protocol behavior under latency and dropouts. The habit is to ask how a system fails before asking how it demos.
+
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
 ## Stack
 
@@ -87,11 +97,9 @@ The loop is deliberate: architecture first, then implementation, then the operat
 | **Data** | ETL, analytics, forecasting notebooks, operational dashboards |
 | **Security** | Threat-aware design, protocol literacy, access control, secure integration testing |
 
----
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
 ## Selected systems
-
-These are public repositories that show the range: ERP modules, simulation, cloud deploy targets, protocol labs, and applied ML.
 
 <table>
 <tr>
@@ -152,7 +160,7 @@ More applied work lives in [Diabetes](https://github.com/HappyBiningu/Diabetes),
 
 </div>
 
----
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
 ## Repo radar
 
@@ -162,14 +170,11 @@ Public GitHub activity, generated from the API and refreshed by a scheduled work
   <img src="./assets/repo-radar.svg" alt="Public repository radar" width="100%" />
 </div>
 
-**What the public graph currently shows**
-
 - **70** public repositories, **57** original and **13** forks used as labs or upstream study.
 - Original work clusters around **TypeScript**, **JavaScript/HTML**, **Python**, and **Jupyter** analysis.
 - The catalog spans product systems, education platforms, cloud deploy experiments, protocol labs, and data-science notebooks.
-- 2026 is the densest shipping year so far, with campus systems, mobility apps, and TypeScript product work landing in public.
 
----
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
 ## Live telemetry
 
@@ -184,11 +189,9 @@ Public GitHub activity, generated from the API and refreshed by a scheduled work
 
 </div>
 
----
-
 ## Contribution snake
 
-The contribution grid is replayed as a snake animation. A GitHub Action rebuilds it every night and publishes the SVG to the `output` branch.
+A GitHub Action rebuilds this every night and publishes the SVG to the `output` branch.
 
 <div align="center">
   <picture>
@@ -198,25 +201,7 @@ The contribution grid is replayed as a snake animation. A GitHub Action rebuilds
   </picture>
 </div>
 
----
-
-## Cloud and security posture
-
-I treat infrastructure as part of the product. Releases go through automation, reverse proxies sit in front of app processes, and integrations with banks or third-party APIs get tested as contracts, including the failure path.
-
-Security work is defensive and engineering-led: identity and access, secret handling, VPN and API integration checks, protocol behavior under latency and dropouts, and the habit of asking how a system fails before asking how it demos.
-
-```text
-[ client ] -> [ nginx / tls ] -> [ app ] -> [ postgres ]
-                  |                 |
-                  v                 v
-            [ github actions ]  [ logs / metrics ]
-                  |
-                  v
-            [ azure runtime ]
-```
-
----
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
 ## Trajectory
 
@@ -230,20 +215,12 @@ Security work is defensive and engineering-led: identity and access, secret hand
 
 Education: BSc Information Systems, Midlands State University. Cybersecurity study through the University of Maryland. DataCamp certifications in Data Engineering and AI Engineering for Data Scientists.
 
----
-
 ## Automations on this profile
-
-This repository is the control plane for the profile:
 
 | Workflow | Cadence | Output |
 | --- | --- | --- |
 | [`repo-radar.yml`](.github/workflows/repo-radar.yml) | Daily | Regenerates [`assets/repo-radar.svg`](assets/repo-radar.svg) from the GitHub API |
 | [`snake.yml`](.github/workflows/snake.yml) | Daily | Rebuilds the contribution snake on the `output` branch |
-
-After the first push, enable **Read and write** workflow permissions, then run both workflows once from the Actions tab.
-
----
 
 <div align="center">
 
@@ -251,6 +228,6 @@ After the first push, enable **Read and write** workflow permissions, then run b
 tinotenda@prod:~$ echo "Build the system. Watch the system. Then make the system boringly reliable."
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,100:020617&height=70&section=footer" width="100%" alt="" />
+<img src="./assets/scan-divider.svg" width="100%" alt="" />
 
 </div>

@@ -131,9 +131,19 @@ def generate_svg(repos: list[dict]) -> str:
       <stop offset="0%" stop-color="#22d3ee"/>
       <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
+    <clipPath id="frame"><rect width="840" height="460" rx="18"/></clipPath>
   </defs>
+  <style>
+    .scan {{ animation: sweep 3.6s linear infinite; }}
+    .pulse {{ animation: pulse 1.8s ease-in-out infinite; }}
+    @keyframes sweep {{ from {{ transform: translateY(-30px); }} to {{ transform: translateY(470px); }} }}
+    @keyframes pulse {{ 50% {{ opacity: .45; }} }}
+  </style>
+  <g clip-path="url(#frame)">
   <rect width="840" height="460" rx="18" fill="url(#bg)" stroke="#1e293b"/>
+  <rect class="scan" x="0" y="0" width="840" height="26" fill="#22d3ee" opacity=".08"/>
   <rect x="0" y="0" width="840" height="6" rx="3" fill="url(#accent)"/>
+  <circle class="pulse" cx="812" cy="28" r="5" fill="#4ade80"/>
   <text x="28" y="48" fill="#67e8f9" font-size="13" letter-spacing="3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">PUBLIC REPO RADAR</text>
   <text x="28" y="82" fill="#f8fafc" font-size="26" font-family="ui-sans-serif, system-ui, sans-serif">Live signal from github.com/{escape(USER)}</text>
   <text x="28" y="108" fill="#94a3b8" font-size="13" font-family="ui-sans-serif, system-ui, sans-serif">Auto-refreshed from the GitHub API · {escape(generated)}</text>
@@ -162,6 +172,7 @@ def generate_svg(repos: list[dict]) -> str:
   {''.join(featured_rows)}
 
   <text x="28" y="430" fill="#64748b" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">FEATURED THREAD  {escape(featured_line)}</text>
+  </g>
 </svg>
 '''
 
