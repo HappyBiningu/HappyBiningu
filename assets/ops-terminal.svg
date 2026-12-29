@@ -1,65 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Animated operations terminal">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="562" viewBox="0 0 900 562" role="img" aria-label="Kali-style terminal typing a live operations session">
   <defs>
     <linearGradient id="term" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#071018"/>
-      <stop offset="100%" stop-color="#020617"/>
+      <stop offset="0%" stop-color="#12151c"/>
+      <stop offset="100%" stop-color="#0a0c10"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="900" height="340" rx="16"/></clipPath>
+    <clipPath id="frame"><rect width="900" height="562" rx="14"/></clipPath>
+    <clipPath id="type0"><rect x="24" y="51" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="0.25s" dur="0.87s" fill="freeze"/></rect></clipPath><clipPath id="type1"><rect x="24" y="71" width="0" height="18"><animate attributeName="width" from="0" to="97.0" begin="1.20s" dur="0.38s" fill="freeze"/></rect></clipPath><clipPath id="type2"><rect x="24" y="117" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="2.10s" dur="0.87s" fill="freeze"/></rect></clipPath><clipPath id="type3"><rect x="24" y="137" width="0" height="18"><animate attributeName="width" from="0" to="203.7" begin="3.06s" dur="0.80s" fill="freeze"/></rect></clipPath><clipPath id="type4"><rect x="24" y="219" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="4.66s" dur="0.87s" fill="freeze"/></rect></clipPath><clipPath id="type5"><rect x="24" y="239" width="0" height="18"><animate attributeName="width" from="0" to="135.8" begin="5.61s" dur="0.53s" fill="freeze"/></rect></clipPath><clipPath id="type6"><rect x="24" y="285" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="6.66s" dur="0.87s" fill="freeze"/></rect></clipPath><clipPath id="type7"><rect x="24" y="305" width="0" height="18"><animate attributeName="width" from="0" to="281.3" begin="7.62s" dur="1.10s" fill="freeze"/></rect></clipPath><clipPath id="type8"><rect x="24" y="351" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="9.24s" dur="0.87s" fill="freeze"/></rect></clipPath><clipPath id="type9"><rect x="24" y="371" width="0" height="18"><animate attributeName="width" from="0" to="475.3" begin="10.19s" dur="1.86s" fill="freeze"/></rect></clipPath><clipPath id="type10"><rect x="24" y="417" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="12.57s" dur="0.87s" fill="freeze"/></rect></clipPath><clipPath id="type11"><rect x="24" y="437" width="0" height="18"><animate attributeName="width" from="0" to="407.4" begin="13.53s" dur="1.60s" fill="freeze"/></rect></clipPath><clipPath id="type12"><rect x="24" y="501" width="0" height="18"><animate attributeName="width" from="0" to="223.1" begin="15.78s" dur="0.87s" fill="freeze"/></rect></clipPath>
   </defs>
   <style>
-    .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, monospace; }
-    .dim { fill: #64748b; }
-    .ok { fill: #4ade80; }
-    .cyan { fill: #67e8f9; }
-    .white { fill: #e2e8f0; }
-    .amber { fill: #fbbf24; }
-    .line { opacity: 0; animation: reveal 14s linear infinite; }
-    .l1 { animation-delay: .2s; }
-    .l2 { animation-delay: 1.1s; }
-    .l3 { animation-delay: 2.0s; }
-    .l4 { animation-delay: 2.9s; }
-    .l5 { animation-delay: 3.8s; }
-    .l6 { animation-delay: 4.7s; }
-    .l7 { animation-delay: 5.6s; }
-    .l8 { animation-delay: 6.5s; }
-    .l9 { animation-delay: 7.4s; }
-    .l10 { animation-delay: 8.4s; }
-    .cursor { animation: blink 1s steps(1) infinite; }
+    .blink { animation: blink 1s steps(1) infinite; }
     .led { animation: pulse 1.4s ease-in-out infinite; }
-    @keyframes reveal {
-      0% { opacity: 0; }
-      4% { opacity: 1; }
-      92% { opacity: 1; }
-      100% { opacity: 0; }
-    }
     @keyframes blink { 50% { opacity: 0; } }
     @keyframes pulse { 50% { opacity: .35; } }
-    @keyframes crawl { from { transform: translateX(0); } to { transform: translateX(-50%); } }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="900" height="340" fill="url(#term)" stroke="#164e63" rx="16"/>
-    <rect width="900" height="36" fill="#0b1724"/>
-    <circle cx="22" cy="18" r="6" fill="#fb7185"/>
-    <circle cx="42" cy="18" r="6" fill="#fbbf24"/>
-    <circle cx="62" cy="18" r="6" fill="#4ade80"/>
-    <text class="mono dim" x="86" y="23">ops@happybiningu — live session</text>
-    <circle class="led" cx="860" cy="18" r="5" fill="#4ade80"/>
-    <text class="mono cyan line l1" x="24" y="68">root@ops:~$ ./boot-profile.sh --watch</text>
-    <text class="mono dim line l2" x="24" y="96">[  0.12] identity handshake ............... OK</text>
-    <text class="mono dim line l3" x="24" y="120">[  0.44] mount azure runtime .............. OK</text>
-    <text class="mono dim line l4" x="24" y="144">[  0.81] inspect tls edge / nginx ......... OK</text>
-    <text class="mono dim line l5" x="24" y="168">[  1.10] replay api contracts ............. OK</text>
-    <text class="mono amber line l6" x="24" y="192">[  1.48] packet capture on eth0 ........... LIVE</text>
-    <text class="mono white line l7" x="24" y="216">[  1.92] protocol lab: http2 / quic / grpc  WATCHING</text>
-    <text class="mono ok line l8" x="24" y="244">ACCESS GRANTED  ·  profile unlocked  ·  HappyBiningu</text>
-    <text class="mono cyan line l9" x="24" y="276">root@ops:~$ tail -f /var/log/secure-delivery.log</text>
-    <g class="line l10">
-      <text class="mono dim" x="24" y="304">2026-12-29T00:05:11Z  auth=ok  deploy=green  anomaly=none</text>
-      <rect class="cursor" x="548" y="292" width="9" height="16" fill="#22d3ee"/>
-    </g>
-    <g opacity=".45">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-620 0" dur="10s" repeatCount="indefinite"/>
-      <text class="mono cyan" x="24" y="328">tcp/443 established  ·  tls1.3  ·  actions runner healthy  ·  postgres pool warm  ·  nginx 200  ·  tcp/443 established  ·  tls1.3  ·  actions runner healthy  ·  postgres pool warm  ·  nginx 200  ·  </text>
-    </g>
+    <rect width="900" height="562" fill="url(#term)" stroke="#243044" rx="14"/>
+    <rect width="900" height="34" fill="#0d1016"/>
+    <circle cx="22" cy="17" r="6" fill="#ff5f57"/>
+    <circle cx="42" cy="17" r="6" fill="#febc2e"/>
+    <circle cx="62" cy="17" r="6" fill="#28c840"/>
+    <text x="86" y="22" fill="#8b95a8" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">tinotenda@kali: ~ — live session</text>
+    <circle class="led" cx="868" cy="17" r="5" fill="#2777ff"/>
+    <text clip-path="url(#type0)" x="24" y="64" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text clip-path="url(#type1)" x="24" y="84" fill="#e8eefc" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ whoami</text><text x="24" y="104" fill="#9aa6bd" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">tinotenda<animate attributeName="opacity" from="0" to="1" begin="1.78s" dur="0.1s" fill="freeze"/></text><text clip-path="url(#type2)" x="24" y="130" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text clip-path="url(#type3)" x="24" y="150" fill="#e8eefc" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ cat ./profile.yml</text><text x="24" y="170" fill="#9aa6bd" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">role: Senior Software Engineer<animate attributeName="opacity" from="0" to="1" begin="4.06s" dur="0.1s" fill="freeze"/></text><text x="24" y="188" fill="#9aa6bd" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">focus: cloud  security  data systems<animate attributeName="opacity" from="0" to="1" begin="4.20s" dur="0.1s" fill="freeze"/></text><text x="24" y="206" fill="#9aa6bd" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">host: azure  nginx  github-actions<animate attributeName="opacity" from="0" to="1" begin="4.34s" dur="0.1s" fill="freeze"/></text><text clip-path="url(#type4)" x="24" y="232" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text clip-path="url(#type5)" x="24" y="252" fill="#e8eefc" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ uname -srm</text><text x="24" y="272" fill="#9aa6bd" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">Linux 6.8.0 x86_64<animate attributeName="opacity" from="0" to="1" begin="6.34s" dur="0.1s" fill="freeze"/></text><text clip-path="url(#type6)" x="24" y="298" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text clip-path="url(#type7)" x="24" y="318" fill="#e8eefc" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ systemctl is-active nginx</text><text x="24" y="338" fill="#3dd68c" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">active<animate attributeName="opacity" from="0" to="1" begin="8.92s" dur="0.1s" fill="freeze"/></text><text clip-path="url(#type8)" x="24" y="364" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text clip-path="url(#type9)" x="24" y="384" fill="#e8eefc" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ curl -sI https://localhost/health | head -n 1</text><text x="24" y="404" fill="#3dd68c" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">HTTP/2 200<animate attributeName="opacity" from="0" to="1" begin="12.25s" dur="0.1s" fill="freeze"/></text><text clip-path="url(#type10)" x="24" y="430" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text clip-path="url(#type11)" x="24" y="450" fill="#e8eefc" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ tail -n 2 /var/log/secure-delivery.log</text><text x="24" y="470" fill="#9aa6bd" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">auth=ok  deploy=green  anomaly=none<animate attributeName="opacity" from="0" to="1" begin="15.32s" dur="0.1s" fill="freeze"/></text><text x="24" y="488" fill="#f5c542" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">watch mode enabled<animate attributeName="opacity" from="0" to="1" begin="15.46s" dur="0.1s" fill="freeze"/></text><text clip-path="url(#type12)" x="24" y="514" fill="#2777ff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]</text><text x="24" y="534" fill="#e8eefc" font-size="14" opacity="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">└─$ <animate attributeName="opacity" from="0" to="1" begin="16.74s" dur="0.08s" fill="freeze"/></text>
+    <rect x="62.8" y="522" width="8" height="15" fill="#2777ff" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;1" keyTimes="0;0.97;0.975;0.988;1" dur="18.74s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>

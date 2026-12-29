@@ -2,7 +2,7 @@
 
 <img src="./assets/hero-ops.svg" width="100%" alt="Animated operations banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=4ADE80&center=true&vCenter=true&width=820&lines=booting+production+systems...;watching+packets+on+the+wire...;shipping+cloud+releases+on+azure...;hardening+the+path+from+edge+to+data..." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2400&pause=700&color=2777FF&center=true&vCenter=true&width=820&lines=%E2%94%94%E2%94%80%24+booting+kali+ops+session...;%E2%94%94%E2%94%80%24+watching+packets+on+the+wire...;%E2%94%94%E2%94%80%24+shipping+cloud+releases+on+azure...;%E2%94%94%E2%94%80%24+hardening+the+path+from+edge+to+data..." alt="Typing intro" />
 
 <br/>
 
@@ -19,7 +19,7 @@
 ## Live ops terminal
 
 <div align="center">
-  <img src="./assets/ops-terminal.svg" width="100%" alt="Animated operations terminal" />
+  <img src="./assets/ops-terminal.svg" width="100%" alt="Kali-style terminal typing a live operations session" />
 </div>
 
 I design and ship production software across product engineering, cloud infrastructure, and data-heavy workflows. The work sits where architecture, CI/CD, and systems that have to stay up when the network, the vendor, or the payload misbehaves.
@@ -71,31 +71,10 @@ Security work is engineering-led: identity and access, secret handling, VPN and 
 ## Stack
 
 <div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,r,html,css&theme=dark" alt="Languages" />
-
-**Product engineering**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,django,fastapi,tailwind&theme=dark" alt="Product engineering" />
-
-**Cloud and delivery**
-
-<img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,nginx,github,linux&theme=dark" alt="Cloud and delivery" />
-
-**Data and storage**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,tensorflow,pytorch&theme=dark" alt="Data and storage" />
-
+  <img src="./assets/stack-kali.svg" width="100%" alt="Kali-themed stack dashboard" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=linux,kali,ts,py,js,react,nodejs,azure,docker,nginx,github,postgres&theme=dark" alt="Core stack icons" />
 </div>
-
-| Domain | How I use it |
-| --- | --- |
-| **Engineering** | Full-stack TypeScript and Python systems, API contracts, real-time tracking, OCR / document intelligence |
-| **Cloud** | Azure VM deployments, Nginx edge, GitHub Actions pipelines, environment hardening |
-| **Data** | ETL, analytics, forecasting notebooks, operational dashboards |
-| **Security** | Threat-aware design, protocol literacy, access control, secure integration testing |
 
 <img src="./assets/scan-divider.svg" width="100%" alt="" />
 
@@ -180,12 +159,12 @@ Public GitHub activity, generated from the API and refreshed by a scheduled work
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=HappyBiningu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=HappyBiningu&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=HappyBiningu&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true&title_color=2777ff&icon_color=6ea8ff" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=HappyBiningu&theme=dark&hide_border=true" alt="GitHub streak" />
 
-<img width="72%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HappyBiningu&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img width="72%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HappyBiningu&layout=compact&theme=dark&hide_border=true&langs_count=8&title_color=2777ff" alt="Top languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HappyBiningu&bg_color=020617&color=22d3ee&line=818cf8&point=f8fafc&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HappyBiningu&bg_color=0a0c10&color=6ea8ff&line=2777ff&point=f8fafc&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 

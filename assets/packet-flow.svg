@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Animated packet flow across the production path">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#020617"/>
-      <stop offset="100%" stop-color="#082f49"/>
+      <stop offset="0%" stop-color="#0a0c10"/>
+      <stop offset="100%" stop-color="#121a2b"/>
     </linearGradient>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
-      <path d="M0,0 L8,4 L0,8 Z" fill="#155e75"/>
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2777ff"/>
     </marker>
   </defs>
   <style>
     .label { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #cbd5e1; }
-    .title { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #67e8f9; letter-spacing: 2px; }
-    .node { fill: #0b1220; stroke: #22d3ee; stroke-width: 1.5; }
+    .title { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6ea8ff; letter-spacing: 2px; }
+    .node { fill: #0d1118; stroke: #2777ff; stroke-width: 1.5; }
     .pulse { animation: pulse 1.6s ease-in-out infinite; }
     @keyframes pulse { 50% { opacity: .45; } }
   </style>
-  <rect width="900" height="230" rx="16" fill="url(#bg)" stroke="#164e63"/>
+  <rect width="900" height="230" rx="16" fill="url(#bg)" stroke="#243044"/>
   <text class="title" x="24" y="32">PACKET FLOW  ·  PRODUCTION PATH</text>
   <text class="label" x="640" y="32">watch  tls  ·  route  ·  persist</text>
 
-  <path d="M118 108 H198" stroke="#155e75" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M278 108 H358" stroke="#155e75" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M438 108 H518" stroke="#155e75" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M598 108 H678" stroke="#155e75" stroke-width="2" marker-end="url(#arrow)"/>
-  <path d="M398 140 V178 H250" stroke="#155e75" stroke-width="2" fill="none"/>
-  <path d="M558 140 V178 H710" stroke="#155e75" stroke-width="2" fill="none"/>
+  <path d="M118 108 H198" stroke="#2777ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M278 108 H358" stroke="#2777ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M438 108 H518" stroke="#2777ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M598 108 H678" stroke="#2777ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M398 140 V178 H250" stroke="#2777ff" stroke-width="2" fill="none"/>
+  <path d="M558 140 V178 H710" stroke="#2777ff" stroke-width="2" fill="none"/>
 
   <rect class="node" x="28" y="78" width="90" height="60" rx="10"/>
   <text class="label" x="48" y="112">CLIENT</text>
@@ -42,7 +42,7 @@
   <rect class="node" x="658" y="164" width="110" height="42" rx="10"/>
   <text class="label" x="676" y="190">METRICS</text>
 
-  <circle r="5" fill="#22d3ee">
+  <circle r="5" fill="#2777ff">
     <animateMotion dur="3.2s" repeatCount="indefinite" path="M73 108 H723"/>
   </circle>
   <circle r="4" fill="#4ade80">
@@ -57,5 +57,5 @@
   <circle r="4" fill="#fb7185">
     <animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M558 140 V178 H710"/>
   </circle>
-  <circle class="pulse" cx="858" cy="28" r="5" fill="#4ade80"/>
+  <circle class="pulse" cx="858" cy="28" r="5" fill="#2777ff"/>
 </svg>

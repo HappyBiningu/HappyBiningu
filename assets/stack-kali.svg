@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Kali-themed stack dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0c10"/>
+      <stop offset="100%" stop-color="#121a2b"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6ea8ff; letter-spacing: 2px; }
+    .label { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e8eefc; }
+    .muted { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8b95a8; }
+    .bar { animation: grow 1.6s ease-out both; transform-origin: left center; }
+    @keyframes grow { from { transform: scaleX(.15); } to { transform: scaleX(1); } }
+  </style>
+  <rect width="900" height="280" rx="14" fill="url(#bg)" stroke="#243044"/>
+  <text class="title" x="24" y="32">STACK  ·  KALI OPS VIEW</text>
+  <text class="muted" x="620" y="32">typed loadout  ·  production tools</text>
+
+  <rect x="24" y="52" width="200" height="204" rx="12" fill="#0d1118" stroke="#243044"/>
+  <text class="label" x="40" y="78">LANGUAGES</text>
+  <text class="muted" x="40" y="108">TypeScript</text>
+  <rect x="40" y="116" width="168" height="8" rx="4" fill="#1a2230"/>
+  <rect class="bar" x="40" y="116" width="150" height="8" rx="4" fill="#2777ff"/>
+  <text class="muted" x="40" y="146">Python</text>
+  <rect x="40" y="154" width="168" height="8" rx="4" fill="#1a2230"/>
+  <rect class="bar" x="40" y="154" width="138" height="8" rx="4" fill="#6ea8ff" style="animation-delay:.15s"/>
+  <text class="muted" x="40" y="184">JavaScript</text>
+  <rect x="40" y="192" width="168" height="8" rx="4" fill="#1a2230"/>
+  <rect class="bar" x="40" y="192" width="124" height="8" rx="4" fill="#3dd68c" style="animation-delay:.3s"/>
+  <text class="muted" x="40" y="222">SQL  ·  R  ·  Java</text>
+
+  <rect x="240" y="52" width="200" height="204" rx="12" fill="#0d1118" stroke="#243044"/>
+  <text class="label" x="256" y="78">PRODUCT</text>
+  <text class="muted" x="256" y="112">React  ·  Node</text>
+  <text class="muted" x="256" y="138">Express  ·  Django</text>
+  <text class="muted" x="256" y="164">FastAPI  ·  Tailwind</text>
+  <text class="muted" x="256" y="190">REST  ·  OCR flows</text>
+  <text class="muted" x="256" y="216">realtime tracking</text>
+
+  <rect x="456" y="52" width="200" height="204" rx="12" fill="#0d1118" stroke="#243044"/>
+  <text class="label" x="472" y="78">CLOUD</text>
+  <text class="muted" x="472" y="112">Azure VMs</text>
+  <text class="muted" x="472" y="138">Nginx edge</text>
+  <text class="muted" x="472" y="164">GitHub Actions</text>
+  <text class="muted" x="472" y="190">Docker  ·  Linux</text>
+  <text class="muted" x="472" y="216">AWS  ·  GCP</text>
+
+  <rect x="672" y="52" width="204" height="204" rx="12" fill="#0d1118" stroke="#243044"/>
+  <text class="label" x="688" y="78">DATA / SEC</text>
+  <text class="muted" x="688" y="112">PostgreSQL</text>
+  <text class="muted" x="688" y="138">Redis  ·  MongoDB</text>
+  <text class="muted" x="688" y="164">ETL  ·  notebooks</text>
+  <text class="muted" x="688" y="190">TLS  ·  IAM checks</text>
+  <text class="muted" x="688" y="216">protocol labs</text>
+</svg>

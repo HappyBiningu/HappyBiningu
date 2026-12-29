@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Animated operations banner for Tinotenda Biningu">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#020617"/>
-      <stop offset="55%" stop-color="#04111f"/>
-      <stop offset="100%" stop-color="#06202a"/>
+      <stop offset="0%" stop-color="#0a0c10"/>
+      <stop offset="55%" stop-color="#101624"/>
+      <stop offset="100%" stop-color="#121a2b"/>
     </linearGradient>
     <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#4ade80"/>
+      <stop offset="0%" stop-color="#2777ff"/>
+      <stop offset="100%" stop-color="#6ea8ff"/>
     </linearGradient>
     <filter id="soft">
       <feGaussianBlur stdDeviation="2.4" result="b"/>
@@ -21,7 +21,7 @@
     </clipPath>
   </defs>
   <style>
-    .rain { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #22d3ee; opacity: .28; }
+    .rain { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #2777ff; opacity: .28; }
     .scan { animation: sweep 3.4s linear infinite; }
     .pulse { animation: pulse 1.8s ease-in-out infinite; }
     .blink { animation: blink 1s steps(1) infinite; }
@@ -44,24 +44,24 @@
       <text class="rain" x="670" y="0" style="animation: fall 8.8s linear infinite; animation-delay:-2.6s">1010 0110 11</text>
       <text class="rain" x="780" y="0" style="animation: fall 7.1s linear infinite; animation-delay:-0.8s">scan watch</text>
     </g>
-    <rect class="scan" x="0" y="0" width="900" height="28" fill="#22d3ee" opacity=".08"/>
-    <rect x="0" y="0" width="900" height="240" fill="none" stroke="#134e4a" stroke-width="2" rx="18"/>
-    <circle class="pulse" cx="42" cy="42" r="6" fill="#4ade80" filter="url(#soft)"/>
-    <text x="58" y="47" fill="#86efac" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">OPS CHANNEL LIVE</text>
-    <text x="700" y="47" fill="#67e8f9" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">NODE ZA-JHB-01</text>
+    <rect class="scan" x="0" y="0" width="900" height="28" fill="#2777ff" opacity=".08"/>
+    <rect x="0" y="0" width="900" height="240" fill="none" stroke="#243044" stroke-width="2" rx="18"/>
+    <circle class="pulse" cx="42" cy="42" r="6" fill="#2777ff" filter="url(#soft)"/>
+    <text x="58" y="47" fill="#6ea8ff" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">KALI OPS CHANNEL LIVE</text>
+    <text x="700" y="47" fill="#6ea8ff" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">NODE ZA-JHB-01</text>
     <g class="rise">
       <text x="42" y="118" fill="#f8fafc" font-size="40" font-weight="700" font-family="ui-sans-serif, system-ui, sans-serif" filter="url(#soft)">Tinotenda Biningu</text>
     </g>
-    <text x="42" y="154" fill="#67e8f9" font-size="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">senior engineer  ·  cloud  ·  security  ·  data systems</text>
-    <text x="42" y="188" fill="#94a3b8" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">root@happybiningu:~$ watch systems in motion</text>
-    <rect class="blink" x="392" y="176" width="9" height="16" fill="#22d3ee"/>
+    <text x="42" y="154" fill="#6ea8ff" font-size="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">senior engineer  ·  cloud  ·  security  ·  data systems</text>
+    <text x="42" y="188" fill="#8b95a8" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">┌──(tinotenda㉿kali)-[~]  watch systems in motion</text>
+    <rect class="blink" x="448" y="176" width="9" height="16" fill="#2777ff"/>
     <g>
-      <rect x="42" y="204" width="86" height="22" rx="11" fill="#052e16" stroke="#4ade80"/>
-      <text x="58" y="219" fill="#86efac" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">ONLINE</text>
-      <rect x="138" y="204" width="92" height="22" rx="11" fill="#082f49" stroke="#22d3ee"/>
-      <text x="154" y="219" fill="#67e8f9" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SECURE</text>
-      <rect x="240" y="204" width="104" height="22" rx="11" fill="#1e1b4b" stroke="#818cf8"/>
-      <text x="256" y="219" fill="#c7d2fe" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SHIPPING</text>
+      <rect x="42" y="204" width="86" height="22" rx="11" fill="#0d1a33" stroke="#2777ff"/>
+      <text x="58" y="219" fill="#6ea8ff" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">ONLINE</text>
+      <rect x="138" y="204" width="92" height="22" rx="11" fill="#0d1a33" stroke="#6ea8ff"/>
+      <text x="154" y="219" fill="#d7e6ff" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SECURE</text>
+      <rect x="240" y="204" width="104" height="22" rx="11" fill="#0d1a33" stroke="#3dd68c"/>
+      <text x="256" y="219" fill="#3dd68c" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SHIPPING</text>
     </g>
     <rect x="0" y="236" width="900" height="4" fill="url(#glow)"/>
   </g>
